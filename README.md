@@ -1,8 +1,9 @@
 # Data Structures & Algorithms in Java
 
-Learning and implementing DSA concepts using Java.
+This repository contains my Data Structures and Algorithms practice using Java.
 
-## Topics
+## Topics Covered
+
 - Arrays
 - Searching Algorithms
 - Sorting Algorithms
@@ -10,3 +11,9 @@ Learning and implementing DSA concepts using Java.
 - Queue
 - Linked List
 - Trees
+- Binary Trees
+- Problem Solving
+
+## Purpose
+
+To improve my problem-solving skills and understand efficient algorithms using Java.
