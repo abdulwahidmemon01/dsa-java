@@ -1,2 +1,12 @@
-# dsa-java
-Data Structures and Algorithms in Java with examples, implementations, and practice problems.
+# Data Structures & Algorithms in Java
+
+Learning and implementing DSA concepts using Java.
+
+## Topics
+- Arrays
+- Searching Algorithms
+- Sorting Algorithms
+- Stack
+- Queue
+- Linked List
+- Trees
